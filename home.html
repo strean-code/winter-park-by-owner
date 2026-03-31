@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WinterPark Rent By Owner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #2c3e50, #4ca1af);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #1f2c38;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .properties {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #4ca1af;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>WinterPark by Owner</h1>
+  <p>This domain is available for sale.</p>
+  <p>Phone: (630) 548-5614</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#properties">Properties</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>Why Rent By Owner?</h2>
+  <p>
+    Renting directly from property owners gives you better communication,
+    flexible terms, and lower costs. Browse quality homes and connect
+    directly with the people who manage them. No middleman. No extra fees. Just great homes.
+  </p>
+</section>
+
+<section id="properties">
+  <h2>Featured Properties</h2>
+
+  <div class="properties">
+
+    <div class="card">
+      <img src="condo1.jpg" />
+      <div class="card-content">
+        <h3>In Town Condo Close to Slopes</h3>
+        <p>$1,400 / month</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="condo2.jpg" />
+      <div class="card-content">
+        <h3>Slopeside Ski in Ski out</h3>
+        <p>$1,900 / month</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="condo3.jpg" />
+      <div class="card-content">
+        <h3>Mountain Base Ski in Ski out</h3>
+        <p>$2,200 / month</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: (630) 548-5614</p>
+</section>
+
+<footer>
+  © 2026 WinterPark By Owner | All Rights Reserved
+</footer>
+
+</body>
+</html>
